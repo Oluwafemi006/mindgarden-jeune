@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21 jours de prière et de jeûne</title>
+<meta name="claude:search" content="Page de vente pour un programme chrétien en PDF de 21 jours de prière et de jeûne. Le visiteur découvre le problème, le contenu du programme, un aperçu des pages, le prix et une FAQ, puis clique pour acheter. Style nuit étoilée et lever de soleil, bleu nuit et or. Aussi appelée landing page ou page de vente.">
+<meta name="description" content="Un programme guidé de 21 jours pour vivre ton jeûne avec un plan : un verset, une méditation, une prière et une action chaque jour. PDF à télécharger.">
+<link rel="artifact-thumbnail" href="img/thumb.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;700&display=swap">
+<!-- PIXEL META : colle ici le code du pixel copié depuis le Gestionnaire d'événements -->
+<style>
+/* VOICE: doux, recueilli, chaleureux, direct comme un ami qui encourage
+   IDEA: l'aube après la nuit, le premier matin du jeûne
+   PICTURE: le livret posé dans la lumière d'un lever de soleil, sous un ciel étoilé
+   COLOUR and TYPE: bleu nuit, or, crème (la marque MindGarden) ; Lora + DM Sans
+   LAYOUT: une colonne de lecture, bandes pleine largeur, un bouton d'achat à chaque étape */
+:root{color-scheme:light dark;--night:#151B38;--night2:#2A3366;--gold:#D8A548;--gold2:#F2C77E;--cream:light-dark(#FFFBF3,#141830);--paper:light-dark(#F7EFDF,#1E2446);--ink:light-dark(#22223A,#EDE8F5);--soft:light-dark(#55546A,#B9B4CF);--line:light-dark(#EADFC8,#2F3760)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.6vw,44px);margin-bottom:18px}
+p{margin:0 0 14px}
+.wrap{max-width:1080px;margin:0 auto}.read{max-width:680px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 30px;border-radius:999px;background:var(--gold);color:#151B38;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 10px 30px rgba(216,165,72,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:radial-gradient(ellipse at 70% 115%,#F2C77E 0%,#E39A72 14%,#8A5A7A 30%,#2A3366 58%,#151B38 100%);color:#FFF8EA;overflow:hidden}
+.hero .stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(40px,7vw,90px) max(5vw,18px) clamp(56px,8vw,110px)}
+.brand{font-family:Lora,serif;font-style:italic;color:#FFE9B3;font-size:18px;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,5.6vw,56px);margin-bottom:20px}
+.hero .sub{font-size:19px;color:#E4DDF0;max-width:520px;margin-bottom:28px}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:6px 0 22px}
+.price .now{font-family:Lora,serif;font-size:40px;font-weight:600;color:#FFE9B3;white-space:nowrap}
+.price .was{text-decoration:line-through;color:#B9B4CF;font-size:20px;white-space:nowrap}
+.price .until{font-size:15px;color:#F1DDB0}
+.hero .note{font-size:14px;color:#C9C4DC;margin-top:14px}
+.book{position:relative;justify-self:center;width:min(100%,380px)}
+.book img{display:block;width:100%;border-radius:12px;box-shadow:0 40px 80px rgba(0,0,0,.55);transform:rotate(-3deg)}
+.book::before{content:"";position:absolute;inset:-18% -25%;background:radial-gradient(circle,rgba(255,230,168,.45),transparent 60%);z-index:-1}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .sub{margin-inline:auto}.price{justify-content:center}.book{width:min(78%,300px);order:-1}.brand{margin-bottom:16px}}
+</style>
+<header class="hero">
+<svg class="stars" id="stars" aria-hidden="true"></svg>
+<div class="wrap">
+<div>
+<div class="brand">MindGarden</div>
+<h1>Cette année, ne lâche pas ton jeûne au troisième jour.</h1>
+<p class="sub">Un programme guidé de 21 jours pour savoir chaque matin quoi lire, quoi prier et quoi vivre. 15 minutes par jour, sur ton téléphone.</p>
+<div class="price"><span class="now" id="pNow">2 000 F</span><span class="was" id="pWas">3 000 F</span><span class="until" id="pUntil">prix de lancement jusqu'au 31 décembre</span></div>
+<a class="btn cta" href="https://pfbmvtlc.mychariow.shop/prd_g82sfd15">Je commence mes 21 jours</a>
+<p class="note">PDF de 33 pages + 1 guide bonus · téléchargement immédiat · Mobile Money accepté</p>
+</div>
+<div class="book"><img src="img/couverture.jpg" alt="Couverture du livret 21 jours de prière et de jeûne"></div>
+</div>
+</header>
+
+<style>
+.pain{background:var(--cream)}
+.pain ul{list-style:none;padding:0;margin:22px 0}
+.pain li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line)}
+.pain li::before{content:"";position:absolute;left:4px;top:21px;width:12px;height:12px;border:2px solid var(--gold);transform:rotate(45deg)}
+.turn{font-family:Lora,serif;font-size:22px;font-style:italic;color:var(--night2);margin-top:26px}
+:root[data-theme=dark] .turn{color:var(--gold2)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .turn{color:var(--gold2)}}
+</style>
+<section class="band pain"><div class="read">
+<h2>Tu te reconnais ?</h2>
+<p>Chaque année, tu commences le jeûne avec beaucoup de zèle. Puis :</p>
+<ul>
+<li>Au troisième jour, tu ne sais plus quoi lire ni quoi prier.</li>
+<li>La faim prend toute la place, et la prière devient une liste de demandes.</li>
+<li>Tu tiens la journée sans manger, mais tu ne sens pas Dieu plus proche.</li>
+<li>Le travail, la famille et le téléphone grignotent ton temps de prière.</li>
+<li>À la fin, tu te demandes ce qui a vraiment changé.</li>
+</ul>
+<p class="turn">Ce n'est pas un manque de foi. C'est un manque de plan.</p>
+</div></section>
+
+<style>
+.inside{background:var(--paper)}
+.inside .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.page img{display:block;width:100%;max-width:440px;margin:0 auto;border-radius:10px;box-shadow:0 24px 60px rgba(21,27,56,.25)}
+.steps{list-style:none;padding:0;margin:18px 0 0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--night);color:var(--gold2);display:grid;place-items:center;font-family:Lora,serif;font-weight:600}
+.steps b{display:block}
+.cap{font-size:14px;color:var(--soft);text-align:center;margin-top:12px}
+@media(max-width:760px){.inside .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band inside"><div class="wrap">
+<div>
+<h2>Chaque matin, une page. Tu sais exactement quoi faire.</h2>
+<p>« 21 jours de prière et de jeûne » te guide jour après jour, en 15 à 20 minutes :</p>
+<ol class="steps">
+<li><div><b>Un verset biblique</b>pour centrer ta journée sur Dieu.</div></li>
+<li><div><b>Une courte méditation</b>pour comprendre et appliquer le verset.</div></li>
+<li><div><b>Une prière</b>à dire telle quelle ou avec tes mots.</div></li>
+<li><div><b>Une question</b>avec des lignes pour écrire ta réponse.</div></li>
+<li><div><b>Une action concrète</b>pour que ta foi ne reste pas dans la tête.</div></li>
+</ol>
+</div>
+<div class="page"><img src="img/jour1.jpg" alt="Page du jour 1 du programme"><p class="cap">La vraie page du jour 1</p></div>
+</div></section>
+
+<style>
+.weeks{background:var(--night);color:#FFF8EA}
+.weeks h2{text-align:center}
+.weeks .lead{text-align:center;color:#C9C4DC;max-width:620px;margin:0 auto 34px}
+.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.wk div{background:rgba(255,248,234,.06);border:1px solid rgba(241,221,176,.25);border-radius:18px;padding:26px}
+.wk small{color:var(--gold2);font-weight:700;display:block;margin-bottom:6px}
+.wk h3{font-size:24px;margin-bottom:10px}
+.wk p{color:#D9D4E8;margin:0;font-size:16px}
+@media(max-width:760px){.wk{grid-template-columns:1fr}}
+</style>
+<section class="band weeks"><div class="wrap">
+<h2>Trois semaines, un vrai chemin</h2>
+<p class="lead">Les 21 jours se suivent dans un ordre pensé pour que ton jeûne ait un début, un milieu et un aboutissement.</p>
+<div class="wk">
+<div><small>Jours 1 à 7</small><h3>Revenir à Dieu</h3><p>Le cœur, la confession, le pardon, le jeûne qui plaît à Dieu.</p></div>
+<div><small>Jours 8 à 14</small><h3>Fortifier sa foi</h3><p>La Parole, la persévérance, l'inquiétude, la tentation, la reconnaissance.</p></div>
+<div><small>Jours 15 à 21</small><h3>Confier son année</h3><p>Tes projets, ta famille, ton travail, ta paix et ceux qui t'entourent.</p></div>
+</div>
+</div></section>
+
+<style>
+.extra .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.list{list-style:none;padding:0;margin:16px 0}
+.list li{padding:10px 0 10px 30px;position:relative}
+.list li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+@media(max-width:760px){.extra .wrap{grid-template-columns:1fr}.extra .page{order:2}}
+</style>
+<section class="band extra"><div class="wrap">
+<div class="page"><img src="img/guide.jpg" alt="Page du guide du jeûne"><p class="cap">Le guide du jeûne, inclus</p></div>
+<div>
+<h2>Tout ce qu'il faut pour tenir les 21 jours</h2>
+<ul class="list">
+<li><b>Un guide du jeûne :</b> 4 façons de jeûner selon ta santé et ton travail, du jeûne partiel au jeûne de Daniel.</li>
+<li><b>Les précautions de santé</b> à connaître avant de commencer.</li>
+<li><b>Une page « Avant le jour 1 »</b> pour fixer ton objectif et ton moment de prière.</li>
+<li><b>Un tableau de prières</b> pour noter tes demandes et les réponses de Dieu.</li>
+<li><b>Un engagement pour l'année</b>, pour que le jeûne ne s'arrête pas au jour 22.</li>
+</ul>
+<p>Lisible sur téléphone, imprimable si tu préfères le papier.</p>
+</div>
+</div></section>
+
+<style>
+.bonus{background:var(--paper)}
+.bonus .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.bonus img{display:block;width:100%;max-width:300px;margin:0 auto;border-radius:10px;box-shadow:0 24px 60px rgba(21,27,56,.3);transform:rotate(3deg)}
+.tag{display:inline-block;background:var(--gold);color:#151B38;font-weight:700;border-radius:999px;padding:6px 16px;font-size:15px;margin-bottom:14px}
+@media(max-width:760px){.bonus .wrap{grid-template-columns:1fr;text-align:center}.bonus .list{text-align:left}}
+</style>
+<section class="band bonus"><div class="wrap">
+<div><img src="img/bonus.jpg" alt="Couverture du guide Reconstruire sa vie de prière"></div>
+<div>
+<span class="tag">Offert avec ton programme</span>
+<h2>En bonus : « Reconstruire sa vie de prière »</h2>
+<p>Notre guide vendu 3 500 F, offert pour t'aider à garder une vie de prière vivante après les 21 jours.</p>
+<ul class="list">
+<li><b>Pourquoi la prière s'éteint</b> et comment le reconnaître chez toi.</li>
+<li><b>7 étapes simples</b> pour reprendre, même après une longue période loin de Dieu.</li>
+<li><b>Des prières du matin et du soir</b> prêtes à utiliser.</li>
+<li><b>Un programme de 14 jours</b> d'exercices courts pour ancrer l'habitude.</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.who{background:var(--paper)}
+.who .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:10px}
+.who .cols div{background:var(--cream);border-radius:18px;padding:24px 26px}
+.who h3{font-size:22px;margin-bottom:10px}
+.who ul{margin:0;padding-left:20px}
+.who li{margin-bottom:8px}
+@media(max-width:760px){.who .cols{grid-template-columns:1fr}}
+</style>
+<section class="band who"><div class="wrap">
+<h2>Pour qui ?</h2>
+<div class="cols">
+<div><h3>C'est pour toi si…</h3><ul><li>tu veux vivre le jeûne de janvier avec un plan clair</li><li>tu n'as jamais jeûné et ne sais pas par où commencer</li><li>tu veux le faire seul, en couple ou avec ton groupe de prière</li><li>tu as peu de temps, mais tu veux un vrai moment avec Dieu</li></ul></div>
+<div><h3>Ce n'est pas pour toi si…</h3><ul><li>tu cherches une formule pour obtenir des miracles garantis</li><li>tu veux un régime pour perdre du poids</li><li>tu as un problème de santé et n'as pas encore consulté ton médecin avant un jeûne alimentaire</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.offer{background:radial-gradient(ellipse at 50% 120%,#E39A72 0%,#8A5A7A 22%,#2A3366 55%,#151B38 100%);color:#FFF8EA;text-align:center}
+.offer .box{max-width:560px;margin:0 auto;background:rgba(21,27,56,.55);border:1px solid rgba(241,221,176,.35);border-radius:24px;padding:clamp(26px,5vw,44px)}
+.offer img{width:150px;border-radius:8px;box-shadow:0 20px 40px rgba(0,0,0,.45);margin-bottom:20px}
+.offer .price{justify-content:center}
+.count{display:flex;justify-content:center;gap:10px;margin:4px 0 24px}
+.count div{background:rgba(255,248,234,.08);border-radius:12px;padding:10px 0;width:72px}
+.count b{display:block;font-family:Lora,serif;font-size:28px;color:#FFE9B3}
+.count span{font-size:13px;color:#C9C4DC}
+.offer .note{font-size:14px;color:#C9C4DC;margin-top:16px}
+</style>
+<section class="band offer" id="offre"><div class="box">
+<img src="img/couverture.jpg" alt="">
+<h2>21 jours de prière et de jeûne</h2>
+<p style="color:#F1DDB0;margin:-6px 0 12px">+ en bonus : « Reconstruire sa vie de prière » (valeur 3 500 F)</p>
+<div class="price"><span class="now" id="pNow2">2 000 F</span><span class="was" id="pWas2">3 000 F</span></div>
+<div id="cdWrap"><p style="color:#F1DDB0;margin-bottom:10px">Le prix de lancement se termine dans :</p>
+<div class="count" id="cd"><div><b id="cdD">--</b><span>jours</span></div><div><b id="cdH">--</b><span>heures</span></div><div><b id="cdM">--</b><span>min</span></div></div></div>
+<a class="btn cta" href="https://pfbmvtlc.mychariow.shop/prd_g82sfd15">Je commence mes 21 jours</a>
+<p class="note">Paiement sécurisé sur Chariow · Mobile Money et carte · Les deux PDF arrivent juste après le paiement</p>
+</div></section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::after{content:"+";color:var(--gold);font-size:24px}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;color:var(--soft)}
+</style>
+<section class="band faq"><div class="read">
+<h2>Questions fréquentes</h2>
+<details><summary>Comment je reçois le programme ?</summary><p>Juste après le paiement sur Chariow, tu reçois un lien pour télécharger le programme et le guide bonus.</p></details>
+<details><summary>Je peux le lire sur mon téléphone ?</summary><p>Oui. Le PDF est conçu pour être lu sur téléphone. Tu peux aussi l'imprimer.</p></details>
+<details><summary>Je n'ai jamais jeûné. C'est pour moi ?</summary><p>Oui. Le guide propose 4 façons de jeûner, dont des formes adaptées aux débutants et à ceux qui ne peuvent pas sauter de repas.</p></details>
+<details><summary>Je peux commencer après le 1er janvier ?</summary><p>Oui. Le programme se commence n'importe quel jour de l'année.</p></details>
+<details><summary>Je peux le faire en couple ou en groupe ?</summary><p>Oui. Chacun suit la page du jour, et vous partagez vos réponses à la question.</p></details>
+<details><summary>Et si j'ai un problème de santé ?</summary><p>Parle à un médecin avant tout jeûne alimentaire. Le programme propose aussi le jeûne d'une habitude, sans privation de nourriture.</p></details>
+<details><summary>Quelle Bible est utilisée ?</summary><p>Les versets sont tirés de la Bible Louis Segond 1910.</p></details>
+</div></section>
+
+<style>
+.end{background:var(--night);color:#FFF8EA;text-align:center}
+.end blockquote{font-family:Lora,serif;font-style:italic;font-size:clamp(22px,3vw,28px);max-width:640px;margin:0 auto 10px;line-height:1.4}
+.end cite{display:block;font-style:normal;color:var(--gold2);font-size:14px;margin-bottom:30px}
+.foot{background:#0F1430;color:#8F8AA8;text-align:center;font-size:14px;padding:26px 18px 96px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:rgba(21,27,56,.96);color:#FFF8EA;box-shadow:0 -8px 24px rgba(0,0,0,.3)}
+.sticky .btn{min-height:48px;padding:10px 22px;font-size:16px;box-shadow:none}
+.sticky b{font-family:Lora,serif;color:#FFE9B3;font-size:20px;white-space:nowrap}
+@media(max-width:760px){.sticky.on{display:flex}}
+</style>
+<section class="band end">
+<blockquote>« Maintenant encore, dit l'Éternel, revenez à moi de tout votre cœur, avec des jeûnes… »</blockquote>
+<cite>Joël 2 : 12</cite>
+<a class="btn cta" href="https://pfbmvtlc.mychariow.shop/prd_g82sfd15">Je commence mes 21 jours</a>
+</section>
+<footer class="foot">© 2026 MindGarden · Ressources chrétiennes simples et pratiques<br>Ce programme ne remplace pas un avis médical.</footer>
+<div class="sticky" id="sticky"><b id="pNow3">2 000 F</b><a class="btn cta" href="https://pfbmvtlc.mychariow.shop/prd_g82sfd15">Commencer</a></div>
+
+<script>
+{
+const s=document.getElementById('stars');
+const drawStars=()=>{const W=s.clientWidth,H=s.clientHeight;let o='';let seed=7;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let i=0;i<90;i++){const x=r()*W,y=r()*H*0.7;o+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(0.6+r()*1.4).toFixed(1)}" fill="#FBF6EC" opacity="${(0.3+r()*0.6).toFixed(2)}"/>`}
+s.innerHTML=o};const ro=new ResizeObserver(drawStars);ro.observe(s);
+
+const end=new Date(2026,11,31,23,59,59);
+const launch=()=>new Date()<end;
+const setPrice=()=>{
+  if(!launch()){
+    for(const id of ['pNow','pNow2','pNow3'])document.getElementById(id).textContent='3 000 F';
+    for(const id of ['pWas','pWas2','pUntil','cdWrap'])document.getElementById(id).style.display='none';
+    return;
+  }
+  const ms=end-new Date();const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+  document.getElementById('cdD').textContent=d;document.getElementById('cdH').textContent=h;document.getElementById('cdM').textContent=m;
+};
+setPrice();setInterval(setPrice,30000);
+
+const st=document.getElementById('sticky');const hero=document.querySelector('.hero');
+const io=new IntersectionObserver(e=>{st.classList.toggle('on',!e[0].isIntersecting)});io.observe(hero);
+}
+</script>
+</body>
+</html>
