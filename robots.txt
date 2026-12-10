@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oluwafemi006.github.io/mindgarden-jeune/sitemap.xml
